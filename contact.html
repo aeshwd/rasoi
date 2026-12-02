@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Location & Business Hours</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h1>Contact & Location</h1>
+        <p>Reach out for bulk party orders, catering inquiries, or directions to our kitchen.</p>
+      </div>
+
+      <div class="two-col-layout">
+        <div class="card-panel" id="contact-page-details"></div>
+
+        <div class="card-panel">
+          <h3 style="margin-bottom:1rem;">Quick WhatsApp Inquiry</h3>
+          <p style="color:var(--text-muted); margin-bottom:1.25rem;">
+            Have a question about ingredients, party trays, or delivery availability? Send us a direct message on WhatsApp.
+          </p>
+          <form onsubmit="sendDirectInquiry(event)">
+            <div class="form-group">
+              <label for="inq-name">Your Name *</label>
+              <input type="text" id="inq-name" class="form-control" required placeholder="Enter your name" />
+            </div>
+            <div class="form-group">
+              <label for="inq-msg">Your Message *</label>
+              <textarea id="inq-msg" class="form-control" rows="4" required placeholder="Ask about menu items, bulk orders, or timings..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-whatsapp" style="width:100%;">Send Message on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+  <script>
+    function sendDirectInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById("inq-name").value.trim();
+      const msg = document.getElementById("inq-msg").value.trim();
+      if (!name || !msg) return;
+      const text = encodeURIComponent(`Hello ${BUSINESS_CONFIG.businessName},\nMy name is ${name}.\n\nInquiry: ${msg}`);
+      window.open(`https://wa.me/${BUSINESS_CONFIG.whatsappNumber}?text=${text}`, "_blank", "noopener");
+    }
+  </script>
+</body>
+</html>

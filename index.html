@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saffron & Skillet Kitchen | Fresh Local Food Ordering</title>
+  <meta name="description" content="Order freshly prepared Indian meals, snacks, fast food, and beverages online with instant WhatsApp checkout." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-offer-pill">🔥 Direct WhatsApp Ordering • Zero App Commission</span>
+          <h1>Welcome to <span id="hero-business-name">Saffron & Skillet Kitchen</span></h1>
+          <p class="hero-desc" id="hero-tagline">
+            Authentic flavors, freshly crafted daily using farm-fresh ingredients and hygienic kitchen standards.
+          </p>
+          <div class="hero-cta">
+            <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+            <a href="checkout.html" class="btn btn-secondary">Order Now</a>
+          </div>
+          <div class="hero-meta">
+            <div>⏱️ Prep Time: <strong id="hero-prep-time">25 – 35 mins</strong></div>
+            <div>🛵 Min. Delivery Order: <strong id="hero-min-order">₹150</strong></div>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1000&q=80" alt="Delicious freshly cooked Indian feast platter" />
+          <div class="hero-floating-card">
+            <span style="font-size:1.75rem;">🥗</span>
+            <div>
+              <strong>100% Freshly Prepared</strong>
+              <p style="font-size:0.82rem; color:var(--text-muted);">Cooked only after you place your order</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offers & Promotions -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Special Deals</span>
+          <h2>Current Offers & Sample Combos</h2>
+          <p>Sample promotional deals editable directly from the business configuration.</p>
+        </div>
+        <div class="promo-grid" id="promo-grid"></div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section-padding" style="background:#fff5e9; border-top:1px solid var(--border-color); border-bottom:1px solid var(--border-color);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Browse By Craving</span>
+          <h2>Explore Our Food Categories</h2>
+          <p>Tap any category below to filter dishes directly on our menu page.</p>
+        </div>
+        <div class="category-pills" id="home-categories"></div>
+      </div>
+    </section>
+
+    <!-- Featured Food -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Customer Favorites</span>
+          <h2>Featured Signature Dishes</h2>
+          <p>Handpicked bestsellers prepared fresh in our kitchen.</p>
+        </div>
+        <div class="food-grid" id="featured-food-grid"></div>
+        <div style="text-align:center; margin-top:2.5rem;">
+          <a href="menu.html" class="btn btn-outline">View Complete Food Menu →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding" style="background:var(--surface); border-top:1px solid var(--border-color); border-bottom:1px solid var(--border-color);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Promise</span>
+          <h2>Why Choose Us</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon">🍳</div>
+            <h3>Freshly Prepared Food</h3>
+            <p>Every dish is cooked fresh to order—never pre-cooked or reheated.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">🌿</div>
+            <h3>Quality Ingredients</h3>
+            <p>Locally sourced vegetables, pure spices, and trusted dairy products.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">💰</div>
+            <h3>Affordable Pricing</h3>
+            <p>Honest local kitchen prices without inflated third-party app markups.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">📲</div>
+            <h3>Convenient Ordering</h3>
+            <p>Select dishes, review your bill, and send your order straight to WhatsApp.</p>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon">🤝</div>
+            <h3>Friendly Service</h3>
+            <p>Direct communication with our kitchen team for custom spice or allergy notes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Contact Preview -->
+    <section class="section-padding">
+      <div class="container two-col-layout">
+        <div class="card-panel">
+          <span class="section-tag">About Our Kitchen</span>
+          <h2 style="margin-bottom:0.85rem;">Crafted With Passion & Hygiene</h2>
+          <p style="color:var(--text-muted); margin-bottom:1rem;">
+            We started with a simple mission: serve honest, flavorful, home-style and restaurant-grade meals to our local neighborhood with complete transparency.
+          </p>
+          <p style="color:var(--text-muted); margin-bottom:1.5rem;">
+            Whether you prefer picking up a hot takeaway pack on your way home or scheduling doorstep delivery, our direct WhatsApp ordering keeps you directly connected with our counter.
+          </p>
+          <a href="about.html" class="btn btn-outline btn-sm">Read Our Full Story</a>
+        </div>
+
+        <div class="card-panel">
+          <span class="section-tag">Visit or Order</span>
+          <h2 style="margin-bottom:0.85rem;">Location & Contact</h2>
+          <div id="home-contact-details" style="display:flex; flex-direction:column; gap:0.65rem;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Menu | Order Online via WhatsApp</title>
+  <meta name="description" content="Browse our complete food menu with search, veg/non-veg filters, and instant cart addition." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Freshly Cooked</span>
+        <h1>Complete Food Menu</h1>
+        <p>Search dishes, filter by category or dietary preference, and add items to your cart.</p>
+      </div>
+
+      <!-- Search & Dietary Toolbar -->
+      <div class="menu-toolbar">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="search" id="menu-search-input" placeholder="Search dishes (e.g., Paneer, Biryani, Momos)..." aria-label="Search food menu" />
+        </div>
+
+        <div class="diet-filter-group">
+          <button type="button" class="cat-pill diet-filter-btn active" onclick="selectDietFilter('all', this)">All</button>
+          <button type="button" class="cat-pill diet-filter-btn" onclick="selectDietFilter('veg', this)">🟢 Veg Only</button>
+          <button type="button" class="cat-pill diet-filter-btn" onclick="selectDietFilter('nonveg', this)">🔴 Non-Veg</button>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="category-pills" id="menu-category-pills"></div>
+
+      <p id="menu-result-count" style="color:var(--text-muted); font-weight:600; margin-bottom:1.25rem;"></p>
+
+      <!-- Dynamic Food Grid -->
+      <div class="food-grid" id="full-menu-grid"></div>
+    </div>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

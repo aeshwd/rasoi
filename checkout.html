@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Send Order via WhatsApp</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="shared-header"></div>
+
+  <main class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Final Step</span>
+        <h1>Complete Your Order</h1>
+        <p>Fill in your delivery or takeaway details to generate your WhatsApp order slip.</p>
+      </div>
+
+      <div class="two-col-layout">
+        <!-- Customer Details Form -->
+        <div class="card-panel">
+          <h3 style="margin-bottom:1.25rem;">Customer & Delivery Details</h3>
+
+          <div class="alert-box alert-info">
+            <strong>Delivery Info:</strong> Serviceable areas: <span id="service-areas-text"></span>. 
+            Minimum delivery order: <strong id="min-order-text"></strong>.
+          </div>
+
+          <form id="checkout-form" novalidate>
+            <label style="display:block; font-weight:700; font-size:0.9rem; margin-bottom:0.5rem;">Select Order Type *</label>
+            <div class="order-type-selector">
+              <div class="order-type-option selected" id="opt-delivery" onclick="setOrderType('Delivery')">
+                🛵 Home Delivery
+              </div>
+              <div class="order-type-option" id="opt-takeaway" onclick="setOrderType('Takeaway')">
+                🛍️ Self Takeaway
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cust-name">Full Name *</label>
+              <input type="text" id="cust-name" class="form-control" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="cust-phone">Mobile Number *</label>
+              <input type="tel" id="cust-phone" class="form-control" placeholder="e.g., 9876543210" required />
+            </div>
+
+            <div id="delivery-address-fields">
+              <div class="form-group">
+                <label for="cust-address">Complete Delivery Address *</label>
+                <textarea id="cust-address" class="form-control" rows="3" placeholder="House/Flat No., Building, Street, Sector/Colony"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="cust-landmark">Nearby Landmark (Optional)</label>
+                <input type="text" id="cust-landmark" class="form-control" placeholder="e.g., Near Metro Gate 2 / City Park" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cust-instructions">Special Cooking / Delivery Instructions (Optional)</label>
+              <textarea id="cust-instructions" class="form-control" rows="2" placeholder="e.g., Less spicy, include extra mint chutney, ring doorbell"></textarea>
+            </div>
+
+            <div id="checkout-feedback"></div>
+
+            <button type="submit" class="btn btn-whatsapp" style="width:100%;">
+              💬 Place Order via WhatsApp
+            </button>
+
+            <p style="font-size:0.83rem; color:var(--text-muted); text-align:center; margin-top:0.85rem;">
+              Clicking the button opens WhatsApp with your pre-filled order summary. Please tap <strong>Send</strong> in WhatsApp. Your order is confirmed once the shopkeeper replies.
+            </p>
+          </form>
+        </div>
+
+        <!-- Live Bill Summary -->
+        <div class="card-panel" id="checkout-order-summary"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="shared-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
